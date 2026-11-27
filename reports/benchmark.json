@@ -1,0 +1,958 @@
+{
+  "training_size": 720,
+  "loss": [
+    0.6376472,
+    0.5896144,
+    0.5522094,
+    0.5229039,
+    0.5001183,
+    0.4821661,
+    0.4680261,
+    0.4569134,
+    0.4478691,
+    0.4406067,
+    0.4345699,
+    0.4294781,
+    0.4251275,
+    0.4214564,
+    0.4182658,
+    0.4154985,
+    0.4131241,
+    0.4110557,
+    0.4092703,
+    0.407685,
+    0.4062965,
+    0.4050792,
+    0.4040316,
+    0.4031028,
+    0.4022806,
+    0.4015596,
+    0.4009223,
+    0.400332,
+    0.3998122,
+    0.3993369,
+    0.3989078,
+    0.3985157,
+    0.3981571,
+    0.3978246,
+    0.3975084,
+    0.3972192,
+    0.3969428,
+    0.3966888,
+    0.396448,
+    0.396222,
+    0.396002,
+    0.3957917,
+    0.3955891,
+    0.3954026,
+    0.3952229,
+    0.3950359,
+    0.3948635,
+    0.3946958,
+    0.3945278,
+    0.3943745,
+    0.3942181,
+    0.3940711,
+    0.393934,
+    0.3937963,
+    0.3936529,
+    0.3935295,
+    0.3933908,
+    0.3932675,
+    0.3931426,
+    0.3930233,
+    0.3929145,
+    0.3927985,
+    0.3926875,
+    0.3925822,
+    0.3924934,
+    0.3923972,
+    0.3922735,
+    0.3921629,
+    0.392076,
+    0.3919799,
+    0.3918781,
+    0.3917885,
+    0.3917004,
+    0.3916127,
+    0.391521,
+    0.3914331,
+    0.391351,
+    0.3912686,
+    0.3911878,
+    0.3911074,
+    0.3910318,
+    0.3909687,
+    0.390882,
+    0.3908035,
+    0.3907402,
+    0.3906693,
+    0.3905983,
+    0.3905216,
+    0.390455,
+    0.3903879,
+    0.3903204,
+    0.3902649,
+    0.3901907,
+    0.3901135,
+    0.3900426,
+    0.3899762,
+    0.3899189,
+    0.3898521,
+    0.3897809,
+    0.3897176,
+    0.3896546,
+    0.3895915,
+    0.3895292,
+    0.3894678,
+    0.3894063,
+    0.3893453,
+    0.3892818,
+    0.3892201,
+    0.3891645,
+    0.3891065,
+    0.3890484,
+    0.3889775,
+    0.3889192,
+    0.3888573,
+    0.3887959,
+    0.3887345,
+    0.3886749,
+    0.3886193,
+    0.388558,
+    0.3884993,
+    0.388437,
+    0.3883786,
+    0.3883271,
+    0.38826,
+    0.3882013,
+    0.388135,
+    0.3880817,
+    0.3880207,
+    0.3879636,
+    0.3878978,
+    0.387839,
+    0.387775,
+    0.3877232,
+    0.3876583,
+    0.3875981,
+    0.3875376,
+    0.3874768,
+    0.3874154,
+    0.3873567,
+    0.3873067,
+    0.3872607,
+    0.3871821,
+    0.3871167,
+    0.3870589,
+    0.3870009,
+    0.3869364,
+    0.3868783,
+    0.3868178,
+    0.386758,
+    0.3866952,
+    0.3866405,
+    0.386575,
+    0.3865176,
+    0.3864679,
+    0.386396,
+    0.3863362,
+    0.3862771,
+    0.3862174,
+    0.3861597,
+    0.3860988,
+    0.3860398,
+    0.3859871,
+    0.3859272,
+    0.3858738,
+    0.3858071,
+    0.3857479,
+    0.3856917,
+    0.3856408,
+    0.3855712,
+    0.385514,
+    0.3854601,
+    0.3854016,
+    0.3853433,
+    0.3852832,
+    0.3852365,
+    0.3851695,
+    0.3851147,
+    0.3850553,
+    0.3850001,
+    0.3849433
+  ],
+  "cohorts": {
+    "clean": {
+      "size": 240,
+      "mlp_correct": 240,
+      "energy_correct": 240,
+      "points": [
+        {
+          "threshold": 50,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 51,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 52,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 53,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 54,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 55,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 56,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 57,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 58,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 59,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 60,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 61,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 62,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 63,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 64,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 65,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 66,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 67,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 68,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 69,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 70,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 71,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 72,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 73,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 74,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 75,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 76,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 77,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 78,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 79,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 80,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 81,
+          "accepted": 240,
+          "errors": 0
+        },
+        {
+          "threshold": 82,
+          "accepted": 239,
+          "errors": 0
+        },
+        {
+          "threshold": 83,
+          "accepted": 239,
+          "errors": 0
+        },
+        {
+          "threshold": 84,
+          "accepted": 238,
+          "errors": 0
+        },
+        {
+          "threshold": 85,
+          "accepted": 238,
+          "errors": 0
+        },
+        {
+          "threshold": 86,
+          "accepted": 238,
+          "errors": 0
+        },
+        {
+          "threshold": 87,
+          "accepted": 238,
+          "errors": 0
+        },
+        {
+          "threshold": 88,
+          "accepted": 238,
+          "errors": 0
+        },
+        {
+          "threshold": 89,
+          "accepted": 237,
+          "errors": 0
+        },
+        {
+          "threshold": 90,
+          "accepted": 236,
+          "errors": 0
+        },
+        {
+          "threshold": 91,
+          "accepted": 234,
+          "errors": 0
+        },
+        {
+          "threshold": 92,
+          "accepted": 232,
+          "errors": 0
+        },
+        {
+          "threshold": 93,
+          "accepted": 230,
+          "errors": 0
+        },
+        {
+          "threshold": 94,
+          "accepted": 228,
+          "errors": 0
+        },
+        {
+          "threshold": 95,
+          "accepted": 226,
+          "errors": 0
+        },
+        {
+          "threshold": 96,
+          "accepted": 224,
+          "errors": 0
+        },
+        {
+          "threshold": 97,
+          "accepted": 216,
+          "errors": 0
+        },
+        {
+          "threshold": 98,
+          "accepted": 182,
+          "errors": 0
+        },
+        {
+          "threshold": 99,
+          "accepted": 58,
+          "errors": 0
+        }
+      ]
+    },
+    "noisy": {
+      "size": 240,
+      "mlp_correct": 157,
+      "energy_correct": 151,
+      "points": [
+        {
+          "threshold": 50,
+          "accepted": 240,
+          "errors": 83
+        },
+        {
+          "threshold": 51,
+          "accepted": 233,
+          "errors": 80
+        },
+        {
+          "threshold": 52,
+          "accepted": 226,
+          "errors": 77
+        },
+        {
+          "threshold": 53,
+          "accepted": 222,
+          "errors": 74
+        },
+        {
+          "threshold": 54,
+          "accepted": 216,
+          "errors": 71
+        },
+        {
+          "threshold": 55,
+          "accepted": 212,
+          "errors": 68
+        },
+        {
+          "threshold": 56,
+          "accepted": 209,
+          "errors": 67
+        },
+        {
+          "threshold": 57,
+          "accepted": 204,
+          "errors": 62
+        },
+        {
+          "threshold": 58,
+          "accepted": 199,
+          "errors": 60
+        },
+        {
+          "threshold": 59,
+          "accepted": 192,
+          "errors": 59
+        },
+        {
+          "threshold": 60,
+          "accepted": 187,
+          "errors": 58
+        },
+        {
+          "threshold": 61,
+          "accepted": 183,
+          "errors": 58
+        },
+        {
+          "threshold": 62,
+          "accepted": 180,
+          "errors": 55
+        },
+        {
+          "threshold": 63,
+          "accepted": 175,
+          "errors": 53
+        },
+        {
+          "threshold": 64,
+          "accepted": 172,
+          "errors": 52
+        },
+        {
+          "threshold": 65,
+          "accepted": 172,
+          "errors": 52
+        },
+        {
+          "threshold": 66,
+          "accepted": 170,
+          "errors": 52
+        },
+        {
+          "threshold": 67,
+          "accepted": 165,
+          "errors": 50
+        },
+        {
+          "threshold": 68,
+          "accepted": 161,
+          "errors": 48
+        },
+        {
+          "threshold": 69,
+          "accepted": 156,
+          "errors": 46
+        },
+        {
+          "threshold": 70,
+          "accepted": 152,
+          "errors": 45
+        },
+        {
+          "threshold": 71,
+          "accepted": 149,
+          "errors": 43
+        },
+        {
+          "threshold": 72,
+          "accepted": 146,
+          "errors": 43
+        },
+        {
+          "threshold": 73,
+          "accepted": 144,
+          "errors": 41
+        },
+        {
+          "threshold": 74,
+          "accepted": 138,
+          "errors": 38
+        },
+        {
+          "threshold": 75,
+          "accepted": 131,
+          "errors": 36
+        },
+        {
+          "threshold": 76,
+          "accepted": 126,
+          "errors": 35
+        },
+        {
+          "threshold": 77,
+          "accepted": 120,
+          "errors": 33
+        },
+        {
+          "threshold": 78,
+          "accepted": 117,
+          "errors": 32
+        },
+        {
+          "threshold": 79,
+          "accepted": 109,
+          "errors": 29
+        },
+        {
+          "threshold": 80,
+          "accepted": 101,
+          "errors": 26
+        },
+        {
+          "threshold": 81,
+          "accepted": 96,
+          "errors": 24
+        },
+        {
+          "threshold": 82,
+          "accepted": 90,
+          "errors": 21
+        },
+        {
+          "threshold": 83,
+          "accepted": 88,
+          "errors": 19
+        },
+        {
+          "threshold": 84,
+          "accepted": 82,
+          "errors": 16
+        },
+        {
+          "threshold": 85,
+          "accepted": 77,
+          "errors": 14
+        },
+        {
+          "threshold": 86,
+          "accepted": 72,
+          "errors": 11
+        },
+        {
+          "threshold": 87,
+          "accepted": 67,
+          "errors": 10
+        },
+        {
+          "threshold": 88,
+          "accepted": 64,
+          "errors": 10
+        },
+        {
+          "threshold": 89,
+          "accepted": 58,
+          "errors": 8
+        },
+        {
+          "threshold": 90,
+          "accepted": 49,
+          "errors": 7
+        },
+        {
+          "threshold": 91,
+          "accepted": 47,
+          "errors": 7
+        },
+        {
+          "threshold": 92,
+          "accepted": 42,
+          "errors": 6
+        },
+        {
+          "threshold": 93,
+          "accepted": 39,
+          "errors": 6
+        },
+        {
+          "threshold": 94,
+          "accepted": 28,
+          "errors": 4
+        },
+        {
+          "threshold": 95,
+          "accepted": 20,
+          "errors": 4
+        },
+        {
+          "threshold": 96,
+          "accepted": 14,
+          "errors": 3
+        },
+        {
+          "threshold": 97,
+          "accepted": 8,
+          "errors": 2
+        },
+        {
+          "threshold": 98,
+          "accepted": 3,
+          "errors": 0
+        },
+        {
+          "threshold": 99,
+          "accepted": 0,
+          "errors": 0
+        }
+      ]
+    },
+    "stress": {
+      "size": 240,
+      "mlp_correct": 122,
+      "energy_correct": 116,
+      "points": [
+        {
+          "threshold": 50,
+          "accepted": 240,
+          "errors": 118
+        },
+        {
+          "threshold": 51,
+          "accepted": 234,
+          "errors": 115
+        },
+        {
+          "threshold": 52,
+          "accepted": 234,
+          "errors": 115
+        },
+        {
+          "threshold": 53,
+          "accepted": 229,
+          "errors": 114
+        },
+        {
+          "threshold": 54,
+          "accepted": 226,
+          "errors": 111
+        },
+        {
+          "threshold": 55,
+          "accepted": 218,
+          "errors": 107
+        },
+        {
+          "threshold": 56,
+          "accepted": 214,
+          "errors": 105
+        },
+        {
+          "threshold": 57,
+          "accepted": 204,
+          "errors": 99
+        },
+        {
+          "threshold": 58,
+          "accepted": 199,
+          "errors": 95
+        },
+        {
+          "threshold": 59,
+          "accepted": 192,
+          "errors": 92
+        },
+        {
+          "threshold": 60,
+          "accepted": 184,
+          "errors": 90
+        },
+        {
+          "threshold": 61,
+          "accepted": 179,
+          "errors": 88
+        },
+        {
+          "threshold": 62,
+          "accepted": 172,
+          "errors": 86
+        },
+        {
+          "threshold": 63,
+          "accepted": 166,
+          "errors": 82
+        },
+        {
+          "threshold": 64,
+          "accepted": 165,
+          "errors": 81
+        },
+        {
+          "threshold": 65,
+          "accepted": 159,
+          "errors": 79
+        },
+        {
+          "threshold": 66,
+          "accepted": 153,
+          "errors": 76
+        },
+        {
+          "threshold": 67,
+          "accepted": 149,
+          "errors": 74
+        },
+        {
+          "threshold": 68,
+          "accepted": 142,
+          "errors": 67
+        },
+        {
+          "threshold": 69,
+          "accepted": 137,
+          "errors": 66
+        },
+        {
+          "threshold": 70,
+          "accepted": 133,
+          "errors": 64
+        },
+        {
+          "threshold": 71,
+          "accepted": 129,
+          "errors": 62
+        },
+        {
+          "threshold": 72,
+          "accepted": 125,
+          "errors": 59
+        },
+        {
+          "threshold": 73,
+          "accepted": 117,
+          "errors": 56
+        },
+        {
+          "threshold": 74,
+          "accepted": 113,
+          "errors": 54
+        },
+        {
+          "threshold": 75,
+          "accepted": 107,
+          "errors": 49
+        },
+        {
+          "threshold": 76,
+          "accepted": 102,
+          "errors": 48
+        },
+        {
+          "threshold": 77,
+          "accepted": 93,
+          "errors": 45
+        },
+        {
+          "threshold": 78,
+          "accepted": 92,
+          "errors": 44
+        },
+        {
+          "threshold": 79,
+          "accepted": 87,
+          "errors": 42
+        },
+        {
+          "threshold": 80,
+          "accepted": 85,
+          "errors": 41
+        },
+        {
+          "threshold": 81,
+          "accepted": 80,
+          "errors": 40
+        },
+        {
+          "threshold": 82,
+          "accepted": 73,
+          "errors": 35
+        },
+        {
+          "threshold": 83,
+          "accepted": 70,
+          "errors": 32
+        },
+        {
+          "threshold": 84,
+          "accepted": 64,
+          "errors": 30
+        },
+        {
+          "threshold": 85,
+          "accepted": 60,
+          "errors": 27
+        },
+        {
+          "threshold": 86,
+          "accepted": 55,
+          "errors": 26
+        },
+        {
+          "threshold": 87,
+          "accepted": 52,
+          "errors": 25
+        },
+        {
+          "threshold": 88,
+          "accepted": 47,
+          "errors": 22
+        },
+        {
+          "threshold": 89,
+          "accepted": 40,
+          "errors": 21
+        },
+        {
+          "threshold": 90,
+          "accepted": 37,
+          "errors": 21
+        },
+        {
+          "threshold": 91,
+          "accepted": 33,
+          "errors": 18
+        },
+        {
+          "threshold": 92,
+          "accepted": 29,
+          "errors": 15
+        },
+        {
+          "threshold": 93,
+          "accepted": 26,
+          "errors": 13
+        },
+        {
+          "threshold": 94,
+          "accepted": 16,
+          "errors": 8
+        },
+        {
+          "threshold": 95,
+          "accepted": 9,
+          "errors": 4
+        },
+        {
+          "threshold": 96,
+          "accepted": 6,
+          "errors": 1
+        },
+        {
+          "threshold": 97,
+          "accepted": 3,
+          "errors": 1
+        },
+        {
+          "threshold": 98,
+          "accepted": 3,
+          "errors": 1
+        },
+        {
+          "threshold": 99,
+          "accepted": 0,
+          "errors": 0
+        }
+      ]
+    }
+  }
+}
